@@ -72,7 +72,7 @@ MobaXterm:[MobaXterm官网](https://mobaxterm.mobatek.net/)
 
 ### 2、安装S-UI
 感谢alireza0大佬开发如此好用的安装脚本
-<pre><code>bash <(curl -Ls https://raw.githubusercontent.com/admin8800/s-ui/main/install.sh)</pre></code>
+<pre><code>bash <(curl -Ls https://raw.githubusercontent.com/xiaochaib/s-ui/main/install.sh)</pre></code>
 
 ### 3、挑选SNI伪装域名（任选一个）
 <pre><code>
